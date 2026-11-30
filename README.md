@@ -10,6 +10,7 @@ Hands-on Arduino & ESP32 prototyping blueprints with clean `.ino` firmware, part
 | **006** | **HC-SR04 Ultrasonic Sensor Explained + Parking Alert** | 40 kHz Time-of-Flight (`÷ 2` round-trip), 30 ms `pulseIn` timeout & 3-sample median filter | ~$7 | [`day-006-ultrasonic-sensor-explained`](day-006-ultrasonic-sensor-explained/) |
 | **008** | **SG90 Servo Motor Explained + Smooth PWM** | 50 Hz (`20 ms`) PWM (`1.0–2.0 ms`), closed-loop pot feedback & non-blocking `millis()` easing | ~$2 | [`day-008-servo-motor-pwm-explained`](day-008-servo-motor-pwm-explained/) |
 | **010** | **IR Obstacle Sensor Explained (FC-51)** | 940 nm reflection, LM393 comparator, Active-Low `OUT` & 30 ms debounce | ~$1 | [`day-010-ir-obstacle-sensor-explained`](day-010-ir-obstacle-sensor-explained/) |
+| **012** | **Stepper Motor Explained (28BYJ-48 + ULN2003)** | 4-coil 8-step Half-Step (`4,096` steps/rev = `0.088°`), driver protection & coil release | ~$2.50 | [`day-012-stepper-motor-explained`](day-012-stepper-motor-explained/) |
 
 ## Quick Start
 
