@@ -11,6 +11,7 @@ Hands-on Arduino & ESP32 prototyping blueprints with clean `.ino` firmware, part
 | **008** | **SG90 Servo Motor Explained + Smooth PWM** | 50 Hz (`20 ms`) PWM (`1.0–2.0 ms`), closed-loop pot feedback & non-blocking `millis()` easing | ~$2 | [`day-008-servo-motor-pwm-explained`](day-008-servo-motor-pwm-explained/) |
 | **010** | **IR Obstacle Sensor Explained (FC-51)** | 940 nm reflection, LM393 comparator, Active-Low `OUT` & 30 ms debounce | ~$1 | [`day-010-ir-obstacle-sensor-explained`](day-010-ir-obstacle-sensor-explained/) |
 | **012** | **Stepper Motor Explained (28BYJ-48 + ULN2003)** | 4-coil 8-step Half-Step (`4,096` steps/rev = `0.088°`), driver protection & coil release | ~$2.50 | [`day-012-stepper-motor-explained`](day-012-stepper-motor-explained/) |
+| **014** | **Rotary Encoder Explained (KY-040)** | 90° quadrature `CLK`/`DT` pulses, CW vs CCW direction & `attachInterrupt()` + 5 ms debounce | ~$1.50 | [`day-014-rotary-encoder-explained`](day-014-rotary-encoder-explained/) |
 
 ## Quick Start
 
