@@ -12,6 +12,7 @@ Hands-on Arduino & ESP32 prototyping blueprints with clean `.ino` firmware, part
 | **010** | **IR Obstacle Sensor Explained (FC-51)** | 940 nm reflection, LM393 comparator, Active-Low `OUT` & 30 ms debounce | ~$1 | [`day-010-ir-obstacle-sensor-explained`](day-010-ir-obstacle-sensor-explained/) |
 | **012** | **Stepper Motor Explained (28BYJ-48 + ULN2003)** | 4-coil 8-step Half-Step (`4,096` steps/rev = `0.088°`), driver protection & coil release | ~$2.50 | [`day-012-stepper-motor-explained`](day-012-stepper-motor-explained/) |
 | **014** | **Rotary Encoder Explained (KY-040)** | 90° quadrature `CLK`/`DT` pulses, CW vs CCW direction & `attachInterrupt()` + 5 ms debounce | ~$1.50 | [`day-014-rotary-encoder-explained`](day-014-rotary-encoder-explained/) |
+| **016** | **5V Relay Module Explained (Optocoupler + Flyback)** | Isolated high-voltage switching (`COM`/`NO`/`NC`), Active-Low & boot-click fix | ~$1.50 | [`day-016-relay-module-explained`](day-016-relay-module-explained/) |
 
 ## Quick Start
 
