@@ -14,6 +14,7 @@ Hands-on Arduino & ESP32 prototyping blueprints with clean `.ino` firmware, part
 | **014** | **Rotary Encoder Explained (KY-040)** | 90° quadrature `CLK`/`DT` pulses, CW vs CCW direction & `attachInterrupt()` + 5 ms debounce | ~$1.50 | [`day-014-rotary-encoder-explained`](day-014-rotary-encoder-explained/) |
 | **016** | **5V Relay Module Explained (Optocoupler + Flyback)** | Isolated high-voltage switching (`COM`/`NO`/`NC`), Active-Low & boot-click fix | ~$1.50 | [`day-016-relay-module-explained`](day-016-relay-module-explained/) |
 | **018** | **OLED Display Explained (SSD1306 I2C)** | Self-emissive pixels, 2-wire I2C (`A4`/`A5`, `0x3C`), `display.display()` & `F()` RAM guard | ~$2.50 | [`day-018-oled-display-i2c-explained`](day-018-oled-display-i2c-explained/) |
+| **020** | **DHT22 Temp & Humidity Sensor Explained** | `±0.5°C` vs DHT11, 1-wire `10kΩ` pull-up (`D2`), 2-second (`0.5 Hz`) polling rule & `isnan()` guard | ~$3.00 | [`day-020-dht22-sensor-explained`](day-020-dht22-sensor-explained/) |
 
 ## Quick Start
 
