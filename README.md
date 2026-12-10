@@ -18,6 +18,7 @@ Hands-on Arduino & ESP32 prototyping blueprints with clean `.ino` firmware, part
 | **022** | **MOSFET High-Current Switch Explained (`IRLZ44N`)** | 5V logic-level gate, `220Ω` inrush resistor, `10kΩ` boot pull-down & `1N4007` flyback diode | ~$1.50 | [`day-022-mosfet-switch-explained`](day-022-mosfet-switch-explained/) |
 | **024** | **Smart Parking Gate Prototype** | Full build: HC-SR04 3-sample median filter, SG90 servo gate, LEDs & non-blocking `millis()` auto-close | ~$9.00 | [`day-024-smart-parking-gate-prototype`](day-024-smart-parking-gate-prototype/) |
 | **026** | **Touchless Smart Trash Bin Prototype** | Full build: HC-SR04 `<20cm` trigger, SG90 lid servo (`0°→100°`), 3-sample median & hand-clearance guard | ~$8.00 | [`day-026-smart-trash-bin-prototype`](day-026-smart-trash-bin-prototype/) |
+| **028** | **Auto Plant Watering Bot Prototype** | Full build: Capacitive soil sensor, Active-Low relay pump, `35%→55%` hysteresis & 10s flood watchdog | ~$10.00 | [`day-028-auto-plant-watering-bot`](day-028-auto-plant-watering-bot/) |
 
 ## Quick Start
 
