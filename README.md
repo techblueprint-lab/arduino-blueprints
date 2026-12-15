@@ -20,6 +20,7 @@ Hands-on Arduino & ESP32 prototyping blueprints with clean `.ino` firmware, part
 | **026** | **Touchless Smart Trash Bin Prototype** | Full build: HC-SR04 `<20cm` trigger, SG90 lid servo (`0°→100°`), 3-sample median & hand-clearance guard | ~$8.00 | [`day-026-smart-trash-bin-prototype`](day-026-smart-trash-bin-prototype/) |
 | **028** | **Auto Plant Watering Bot Prototype** | Full build: Capacitive soil sensor, Active-Low relay pump, `35%→55%` hysteresis & 10s flood watchdog | ~$10.00 | [`day-028-auto-plant-watering-bot`](day-028-auto-plant-watering-bot/) |
 | **030** | **RFID Smart Door Lock Prototype** | Full build: 3.3V RC522 RFID + SG90 servo deadbolt, 4s auto-relock & 3-strike 15s lockout | ~$12.00 | [`day-030-rfid-smart-door-lock`](day-030-rfid-smart-door-lock/) |
+| **032** | **Smart Gas & Smoke Alarm Prototype** | Full build: MQ-2 sensor 20s warmup baseline, `+140/+80` hysteresis & 30s mute button | ~$9.00 | [`day-032-mq2-gas-smoke-alarm-bot`](day-032-mq2-gas-smoke-alarm-bot/) |
 
 ## Quick Start
 
