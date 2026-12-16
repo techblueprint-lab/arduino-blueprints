@@ -21,6 +21,7 @@ Hands-on Arduino & ESP32 prototyping blueprints with clean `.ino` firmware, part
 | **028** | **Auto Plant Watering Bot Prototype** | Full build: Capacitive soil sensor, Active-Low relay pump, `35%→55%` hysteresis & 10s flood watchdog | ~$10.00 | [`day-028-auto-plant-watering-bot`](day-028-auto-plant-watering-bot/) |
 | **030** | **RFID Smart Door Lock Prototype** | Full build: 3.3V RC522 RFID + SG90 servo deadbolt, 4s auto-relock & 3-strike 15s lockout | ~$12.00 | [`day-030-rfid-smart-door-lock`](day-030-rfid-smart-door-lock/) |
 | **032** | **Smart Gas & Smoke Alarm Prototype** | Full build: MQ-2 sensor 20s warmup baseline, `+140/+80` hysteresis & 30s mute button | ~$9.00 | [`day-032-mq2-gas-smoke-alarm-bot`](day-032-mq2-gas-smoke-alarm-bot/) |
+| **034** | **Laser Tripwire Security Alarm Prototype** | Full build: KY-008 5V laser + LDR auto-baseline at boot & latched intruder alarm + reset | ~$7.00 | [`day-034-laser-tripwire-security-alarm`](day-034-laser-tripwire-security-alarm/) |
 
 ## Quick Start
 
